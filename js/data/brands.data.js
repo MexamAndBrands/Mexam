@@ -31,10 +31,14 @@ window.MEXA_BRANDS = [
   },
   {
     name: "Origin Vanilla",
-    tag: "Pure Vanilla Products",
-    description: "Pure Mexican vanilla for home bakers and kitchens across the UK. Placeholder text: replace with the real brand story.",
-    website: "vanilla-brand/index.html",
-    // The Green Highlight palette from vanilla-brand/css/themes/green-highlight.css
-    colors: { bg: "#1f3d2b", text: "#f3f1e4", accent: "#87c355" },
+    tag: "Hecho en México",
+    description: "Mexican vanilla beans, extract and paste, grown and made in the birthplace of vanilla. Every bean is hand-picked and cured for months in Papantla, Veracruz, the traditional Mexican way.",
+    image: "assets/brands/origin-vanilla-product.webp",
+    logo: "assets/brands/origin-vanilla-logo.svg",
+    website: "https://vanilla-brand.mexamltd.workers.dev/",
+    fit: "contain",
+    // The "Origen" palette from the Origin Vanilla site: Vainilla cream,
+    // Cacao text, Canela oscura accent (passes AA at small sizes)
+    colors: { bg: "#fce9d0", text: "#582725", accent: "#8f5419", media: "#ffffff" },
   },
 ];
