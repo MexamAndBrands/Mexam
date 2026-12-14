@@ -35,7 +35,7 @@ window.MEXA_BRANDS = [
     description: "Mexican vanilla beans, extract and paste, grown and made in the birthplace of vanilla. Every bean is hand-picked and cured for months in Papantla, Veracruz, the traditional Mexican way.",
     image: "assets/brands/origin-vanilla-product.webp",
     logo: "assets/brands/origin-vanilla-logo.svg",
-    website: "https://vanilla-brand.mexamltd.workers.dev/",
+    website: "https://origin-vanilla.mexam.online/",
     fit: "contain",
     // The "Origen" palette from the Origin Vanilla site: Vainilla cream,
     // Cacao text, Canela oscura accent (passes AA at small sizes)
